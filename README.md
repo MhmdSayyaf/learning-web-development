@@ -1,6 +1,6 @@
 # Learning Web Development 🌱
 
-Hi! I'm **Zoe (Muhammad Sayyaf)**, an Elementary Education graduate from Indonesia learning web development step by step — foundations first, one small step every week.
+Hi! I'm **Yaff (Muhammad Sayyaf)**, an Elementary Education graduate from Indonesia learning web development step by step — foundations first, one small step every week.
 
 This repository documents my journey: notes, small exercises, and mini projects as I learn to build digital learning tools for the classroom.
 
