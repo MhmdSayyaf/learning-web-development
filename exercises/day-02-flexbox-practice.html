@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 2 — Flexbox Practice</title>
+<style>
+  body { font-family: sans-serif; background: #1a1b26; color: #c0caf5; margin: 0; padding: 24px; }
+  h1 { text-align: center; }
+
+  /* LATIHAN 1: ubah justify-content jadi space-between, lalu center, lihat bedanya */
+  .row {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap; /* kartu turun ke bawah kalau layar sempit */
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .card {
+    background: #24283b;
+    border-radius: 12px;
+    padding: 24px;
+    width: 180px;
+    text-align: center;
+  }
+  .card .emoji { font-size: 40px; }
+</style>
+</head>
+<body>
+  <h1>Flashcard Hewan 🐾</h1>
+  <div class="row">
+    <div class="card"><div class="emoji">🦁</div><h2>Singa</h2><p>Lion</p></div>
+    <div class="card"><div class="emoji">🐘</div><h2>Gajah</h2><p>Elephant</p></div>
+    <div class="card"><div class="emoji">🦒</div><h2>Jerapah</h2><p>Giraffe</p></div>
+    <div class="card"><div class="emoji">🐢</div><h2>Kura-kura</h2><p>Turtle</p></div>
+    <div class="card"><div class="emoji">🦉</div><h2>Burung Hantu</h2><p>Owl</p></div>
+    <div class="card"><div class="emoji">🐙</div><h2>Gurita</h2><p>Octopus</p></div>
+  </div>
+  <!-- LATIHAN 2: tambah 2 kartu hewan lagi di atas, lalu kecilkan jendela browser.
+       Kartunya otomatis turun ke baris baru karena flex-wrap. -->
+</body>
+</html>
